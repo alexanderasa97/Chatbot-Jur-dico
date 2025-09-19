@@ -1,0 +1,1 @@
+boto3 langchain langchain-aws chromadb pypdf python-telegram-bot tiktoken transformers awscli
